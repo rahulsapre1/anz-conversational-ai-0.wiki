@@ -1,7 +1,7 @@
 # ContactIQ : https://anz-conversational-ai-0.onrender.com 
 
 
-It takes unto 30s to load, please be patient :)
+It takes upto 30s to load, please be patient :)
 
 
 **Conversational AI for Banking (MVP)**
